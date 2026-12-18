@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bkash-django"
+version = "0.1.0"
+description = "Django settings integration for the bkash bridge"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["bkash-python>=0.1,<0.2", "Django>=4.2,<7"]
+
+[project.urls]
+Repository = "https://github.com/iamtashanto/bkash-django"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["py.typed"]
